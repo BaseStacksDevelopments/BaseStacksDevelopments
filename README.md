@@ -1,39 +1,50 @@
+# BaseStacks
+
 <div align="center">
 
-# BaseStacks
-### *Softwares estruturados para rotinas reais*
-*(Structured software for real-world workflows)*
+  <img src="banner.svg" alt="BaseStacks Banner" width="100%" />
 
-<p align="center">
-  <img src="https://via.placeholder.com/150/0F3D91/FFFFFF?text=BS" alt="BaseStacks Logo" width="100"/>
-</p>
+  <h3>Softwares estruturados para rotinas reais</h3>
+  <p><em>Structured software for real-world workflows</em></p>
 
-[🌐 Site Oficial](https://seusite.com.br) • [📧 Contato](mailto:basestacksdevelopments@gmail.com)
-
+  <p>
+    <a href="mailto:basestacksdevelopments@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-basestacksdevelopments%40gmail.com-0F3D91?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <img src="https://img.shields.io/badge/Status-Em_Constru%C3%A7%C3%A3o-F26B1D?style=flat-square" alt="Status" />
+  </p>
 </div>
 
 ---
 
-## 🚀 Quem Somos
+## 🚀 Sobre a BaseStacks
 
-A **BaseStacks** é uma empresa de tecnologia focada em construir soluções digitais robustas, confiáveis e diretas ao ponto. Operamos em um modelo híbrido que une:
-- 🛠️ **Produtos SaaS próprios** voltados para otimização de rotinas;
-- 🏢 **Sistemas internos sob medida** para pequenas e médias empresas;
-- 💻 **Projetos e soluções sob demanda** para profissionais autônomos e criadores.
+A **BaseStacks** é um modelo híbrido que une produtos SaaS próprios, sistemas internos sob medida e projetos/freelas sob demanda. Desenvolvemos soluções robustas e eficientes voltadas para pequenos negócios, profissionais autônomos e criadores.
 
-Nossos pilares são **confiança, tecnologia e solidez** — sem excessos robóticos ou clichês corporativos, entregando softwares que funcionam de verdade para o dia a dia.
+Nossos pilares fundamentais são **confiança, tecnologia e solidez** — rejeitando estéticas puramente robóticas/sci-fi exageradas ou clichês genéricos de TI. Acreditamos em softwares limpos, funcionais e perfeitamente adaptados ao mundo real.
 
 ---
 
-## 🎯 Nosso Foco
+## 💡 O que fazemos
 
-- **Pequenos Negócios:** Automação e eficiência operacional acessíveis.
-- **Profissionais Independentes & Criadores:** Ferramentas ágeis para escalar fluxos de trabalho.
-- **Desenvolvimento Sob Medida:** Engenharia de software limpa, escalável e focada em resultados.
+- **Produtos SaaS Próprios:** Ferramentas digitais focadas em resolver dores recorrentes de criadores e pequenos negócios.
+- **Sistemas Sob Medida:** Arquitetura e desenvolvimento de sistemas internos personalizados para otimizar operações.
+- **Projetos sob Demanda:** Desenvolvimento ágil e dedicado de aplicações web e mobile para clientes e parceiros.
 
 ---
 
-## 📬 Fale Conosco
+## 🛠️ Tecnologias & Stack
 
-Tem uma ideia de projeto, interesse em nossos produtos ou quer trocar uma ideia?
+Trabalhamos com tecnologias modernas, focadas em manutenibilidade, performance e escalabilidade:
+
+- **Frontend & Mobile:** React, Next.js, TypeScript, Tailwind CSS, Flutter
+- **Backend & APIs:** Node.js, Python, PostgreSQL, REST & GraphQL
+- **Infraestrutura & DevOps:** Docker, AWS, Vercel, CI/CD
+
+---
+
+## 📫 Contato
+
+Tem um projeto em mente ou quer conhecer mais sobre nossos produtos? Entre em contato conosco:
+
 - **E-mail:** [basestacksdevelopments@gmail.com](mailto:basestacksdevelopments@gmail.com)
